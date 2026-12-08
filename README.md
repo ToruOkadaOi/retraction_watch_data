@@ -1,6 +1,6 @@
 # Retraction Watch Data
 
-This repository contains the latest mirrored snapshot of [Crossref's Retraction Watch dataset](https://gitlab.com/crossref/retraction-watch-data), generated on **2026-12-04**.
+This repository contains the latest mirrored snapshot of [Crossref's Retraction Watch dataset](https://gitlab.com/crossref/retraction-watch-data), generated on **2026-12-07**.
 
 The dataset is accompanied by a knowledge graph and an interactive research dashboard.
 
